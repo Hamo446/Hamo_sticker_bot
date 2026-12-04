@@ -24,7 +24,9 @@ const commands = new Map();
 for (const name of [
   'stickers', 'toimg', 'tomp4', 'namesticker', 'recortar', 'owner', 'menu',
   'ping', 'quiz', 'tictactoe', 'fun', 'general', 'photo', 'photohd', 'anime', 'reactionpack',
-]) 
+]) {
+  const plugin = require(`./plugins/${name}`);
+  for (const c of [plugin.command, ...(plugin.aliases || [])]) commands.set(c, plugin);
 }
 
 const AUTH_DIR = path.join(__dirname, 'baileys_auth_info');
