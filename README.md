@@ -216,13 +216,13 @@ pkg install -y nodejs-lts ffmpeg git python
 ### 3. تنزيل المشروع
 
 ```bash
-git clone https://github.com/Hamo446/Hamo_sticker_bot.git ~/botstickers
+git clone https://github.com/Hamo446/Hamo_sticker_bot.git ~/Hamo_sticker_bot
 ```
 
 ### 4. تثبيت المكتبات
 
 ```bash
-cd ~/botstickers
+cd ~/Hamo_sticker_bot
 npm install
 ```
 
@@ -237,7 +237,7 @@ bash start.sh
 ### التشغيل مرة أخرى
 
 ```bash
-cd ~/botstickers && bash start.sh
+cd ~/Hamo_sticker_bot && bash start.sh
 ```
 
 ---
@@ -247,7 +247,7 @@ cd ~/botstickers && bash start.sh
 للتحديث يدويًا من Termux:
 
 ```bash
-cd ~/botstickers
+cd ~/Hamo_sticker_bot
 git pull
 npm install
 bash start.sh
