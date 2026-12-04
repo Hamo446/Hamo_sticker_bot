@@ -301,11 +301,6 @@ rm -rf ~/botstickers
 
 ## 🏢 الشكر والتقدير
 
-**Broken Reality Studio**
-
-مشروع مخصص ومحسّن انطلاقًا من العمل الأصلي لـ [OPglobalBOT](https://github.com/opgbl/BotStickers).
-
-شكرًا للمطورين والمساهمين الذين جعلوا المشروع الأصلي ممكنًا.
 
 ---
 
