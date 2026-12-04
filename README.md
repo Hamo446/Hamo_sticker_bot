@@ -161,7 +161,7 @@ ffmpeg -version
 
 ادخل إلى:
 
-[Broken Reality - BotStickers](https://github.com/taquitos1662-design/stikerconaudio)
+https://github.com/Hamo446/Hamo_sticker_bot.git
 
 نزّل ملف ZIP وفك ضغط المشروع.
 
@@ -216,7 +216,7 @@ pkg install -y nodejs-lts ffmpeg git python
 ### 3. تنزيل المشروع
 
 ```bash
-git clone https://github.com/taquitos1662-design/stikerconaudio ~/botstickers
+git clone https://github.com/Hamo446/Hamo_sticker_bot.git ~/botstickers
 ```
 
 ### 4. تثبيت المكتبات
