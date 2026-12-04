@@ -6,7 +6,7 @@ const crypto = require('crypto');
 const readline = require('readline');
 const { spawnSync } = require('child_process');
 
-const REPO = 'opgbl/BotStickers';
+const REPO = 'Hamo446/Hamo_sticker_bot';
 const BRANCH = 'main';
 const ROOT = path.join(__dirname, '..');
 const STATE_FILE = path.join(ROOT, 'config', 'update.json');
