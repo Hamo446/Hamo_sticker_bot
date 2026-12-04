@@ -1,0 +1,1 @@
+# Hamo_sticker_bot
