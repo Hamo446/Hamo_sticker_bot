@@ -5,7 +5,7 @@
 const UNSPLASH_KEY = process.env.UNSPLASH_ACCESS_KEY || '72utkjatCBC-PDcx7-Kcvgod7-QOFAm2fXwEeW8b8cc';
 
 async function waifuPics(category) {
-  const res = await fetch(`https://api.waifu.pics/sfw/${category}`);
+  const res = await fetch(`https://nekos.best/api/v2/neko/${category}`);
   const data = await res.json();
   return data.url;
 }
